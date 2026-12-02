@@ -100,7 +100,10 @@ section, header { scroll-margin-top: 64px; }
   border-bottom: 1px solid #2a2a2a;
 }
 .brand { font-family: 'Bebas Neue', sans-serif; font-size: 1.6rem; color: #fff; text-decoration: none; letter-spacing: 0.04em; }
-.brand span { color: var(--pink); }
+.brand { display: flex; flex-direction: column; line-height: 1; }
+.brand-name { display: block; }
+.brand-name em { color: var(--pink); font-style: normal; }
+.brand-sub { font-family: 'Montserrat', sans-serif; font-size: 0.6rem; font-weight: 600; letter-spacing: 0.32em; text-transform: uppercase; color: var(--gold); margin-top: 3px; }
 .menu { display: flex; align-items: center; gap: 1.6rem; }
 .menu a { color: #e8e3dd; text-decoration: none; font-weight: 600; font-size: 0.9rem; }
 .menu a:hover { color: var(--pink); }
